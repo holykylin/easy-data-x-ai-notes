@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "performed_by": "Codex AI assistant on behalf of the learner",
+  "mode": "offline rule-based Mock KnowledgeAgent; no real LLM, external database, or LangSmith calls",
+  "health": {
+    "status": "ok"
+  },
+  "traffic_stdout": "Demo traffic completed: sent=100, hallucination=14, handoff=14, missing_knowledge=14, retrieval_failure=14, retrieval_miss=15, success=15, tool_failure=14",
+  "api_counters": {
+    "agent_requests_total": 100.0,
+    "agent_token_usage_total": 2344.0,
+    "agent_cost_total": 0.046879999999999956,
+    "agent_knowledge_available_total": 44.0,
+    "agent_knowledge_evaluated_total": 86.0,
+    "agent_retrieval_total": 44.0,
+    "agent_retrieval_hit_total": 29.0,
+    "agent_retrieval_errors_total": 14.0,
+    "agent_answer_evaluated_total": 100.0,
+    "agent_answer_correct_total": 86.0,
+    "agent_hallucination_total": 14.0,
+    "agent_tasks_total": 100.0,
+    "agent_task_success_total": 15.0,
+    "agent_handoff_total": 71.0,
+    "agent_tool_calls_total": 14.0,
+    "agent_tool_errors_total": 14.0
+  },
+  "server_stopped_after_run": true,
+  "not_executed": [
+    "Docker Compose / Prometheus scrape / Grafana UI",
+    "LangSmith remote tracing",
+    "I8 LoCoMo / LoCoMo Plus / SWE-bench Pro / Harbor E2E"
+  ],
+  "course_checkout_commit": "3ba4823ed014ad9057e1c94e333222113556d4ab",
+  "python_version": "3.12.7",
+  "package_versions": {
+    "PyYAML": "6.0.3",
+    "fastapi": "0.163.1",
+    "uvicorn": "0.54.0",
+    "prometheus-client": "0.26.0"
+  },
+  "source_sha256": {
+    "app/agent.py": "577c7569e3a11af92950952496b48367909b52141423a28e509c8569c72d9f6a",
+    "app/evaluation/evaluators.py": "0f2f33649698cac4706bf8cfdfb9a107a338c4449d1cdff1b213837ecff77978",
+    "data/eval_dataset.jsonl": "1694db7fd1a1252096bdd1474df81fdc9e54979235bdfb1a40efbec990758010",
+    "data/knowledge_base.json": "edfc652aa3577872f7a94571c0f2573764523e200cd73a3db54278b97897a130",
+    "config/roi_scenarios.yaml": "6607f9636b97640bd38fdfc88a37e3a04a0e99118ce8cd600cccfedda9c69d27"
+  }
+}

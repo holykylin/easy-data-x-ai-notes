@@ -1,0 +1,138 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 3742.0
+python_gc_objects_collected_total{generation="1"} 25.0
+python_gc_objects_collected_total{generation="2"} 0.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 132.0
+python_gc_collections_total{generation="1"} 11.0
+python_gc_collections_total{generation="2"} 1.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="7",version="3.12.7"} 1.0
+# HELP agent_requests_total Total Agent API requests grouped by HTTP handling status.
+# TYPE agent_requests_total counter
+agent_requests_total{agent_version="mock-v1",environment="local",status="success"} 100.0
+# HELP agent_requests_created Total Agent API requests grouped by HTTP handling status.
+# TYPE agent_requests_created gauge
+agent_requests_created{agent_version="mock-v1",environment="local",status="success"} 1.7969945754853258e+09
+# HELP agent_errors_total Total Agent API errors grouped by stable error type.
+# TYPE agent_errors_total counter
+# HELP agent_request_duration_seconds Agent API request duration in seconds.
+# TYPE agent_request_duration_seconds histogram
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.005",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.01",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.025",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.05",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.075",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.1",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.25",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.5",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="0.75",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="1.0",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="2.5",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="5.0",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="7.5",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="10.0",status="success"} 100.0
+agent_request_duration_seconds_bucket{agent_version="mock-v1",environment="local",le="+Inf",status="success"} 100.0
+agent_request_duration_seconds_count{agent_version="mock-v1",environment="local",status="success"} 100.0
+agent_request_duration_seconds_sum{agent_version="mock-v1",environment="local",status="success"} 0.005778300044767093
+# HELP agent_request_duration_seconds_created Agent API request duration in seconds.
+# TYPE agent_request_duration_seconds_created gauge
+agent_request_duration_seconds_created{agent_version="mock-v1",environment="local",status="success"} 1.7969945754853258e+09
+# HELP agent_token_usage_total Total estimated token usage returned by the Agent.
+# TYPE agent_token_usage_total counter
+agent_token_usage_total{agent_version="mock-v1",environment="local"} 2344.0
+# HELP agent_token_usage_created Total estimated token usage returned by the Agent.
+# TYPE agent_token_usage_created gauge
+agent_token_usage_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_cost_total Total mock estimated Agent variable cost in CNY for teaching demos.
+# TYPE agent_cost_total counter
+agent_cost_total{agent_version="mock-v1",environment="local"} 0.046879999999999956
+# HELP agent_cost_created Total mock estimated Agent variable cost in CNY for teaching demos.
+# TYPE agent_cost_created gauge
+agent_cost_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_knowledge_available_total Total tasks where the local knowledge base had supporting knowledge.
+# TYPE agent_knowledge_available_total counter
+agent_knowledge_available_total{agent_version="mock-v1",environment="local"} 44.0
+# HELP agent_knowledge_available_created Total tasks where the local knowledge base had supporting knowledge.
+# TYPE agent_knowledge_available_created gauge
+agent_knowledge_available_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_knowledge_evaluated_total Total tasks whose knowledge availability could be evaluated.
+# TYPE agent_knowledge_evaluated_total counter
+agent_knowledge_evaluated_total{agent_version="mock-v1",environment="local"} 86.0
+# HELP agent_knowledge_evaluated_created Total tasks whose knowledge availability could be evaluated.
+# TYPE agent_knowledge_evaluated_created gauge
+agent_knowledge_evaluated_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_retrieval_total Total tasks evaluated for retrieval metrics.
+# TYPE agent_retrieval_total counter
+agent_retrieval_total{agent_version="mock-v1",environment="local"} 44.0
+# HELP agent_retrieval_created Total tasks evaluated for retrieval metrics.
+# TYPE agent_retrieval_created gauge
+agent_retrieval_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_retrieval_hit_total Total tasks where retrieval matched a knowledge document.
+# TYPE agent_retrieval_hit_total counter
+agent_retrieval_hit_total{agent_version="mock-v1",environment="local"} 29.0
+# HELP agent_retrieval_hit_created Total tasks where retrieval matched a knowledge document.
+# TYPE agent_retrieval_hit_created gauge
+agent_retrieval_hit_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_retrieval_errors_total Total tasks where the retrieval service failed before a result was available.
+# TYPE agent_retrieval_errors_total counter
+agent_retrieval_errors_total{agent_version="mock-v1",environment="local"} 14.0
+# HELP agent_retrieval_errors_created Total tasks where the retrieval service failed before a result was available.
+# TYPE agent_retrieval_errors_created gauge
+agent_retrieval_errors_created{agent_version="mock-v1",environment="local"} 1.7969945755001018e+09
+# HELP agent_answer_evaluated_total Total tasks with an independent expected-answer annotation.
+# TYPE agent_answer_evaluated_total counter
+agent_answer_evaluated_total{agent_version="mock-v1",environment="local"} 100.0
+# HELP agent_answer_evaluated_created Total tasks with an independent expected-answer annotation.
+# TYPE agent_answer_evaluated_created gauge
+agent_answer_evaluated_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_answer_correct_total Total tasks whose answer contains the expected key fact when provided.
+# TYPE agent_answer_correct_total counter
+agent_answer_correct_total{agent_version="mock-v1",environment="local"} 86.0
+# HELP agent_answer_correct_created Total tasks whose answer contains the expected key fact when provided.
+# TYPE agent_answer_correct_created gauge
+agent_answer_correct_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_hallucination_total Total tasks marked as hallucinated by the deterministic Agent.
+# TYPE agent_hallucination_total counter
+agent_hallucination_total{agent_version="mock-v1",environment="local"} 14.0
+# HELP agent_hallucination_created Total tasks marked as hallucinated by the deterministic Agent.
+# TYPE agent_hallucination_created gauge
+agent_hallucination_created{agent_version="mock-v1",environment="local"} 1.796994575530379e+09
+# HELP agent_tasks_total Total Agent tasks completed by the API.
+# TYPE agent_tasks_total counter
+agent_tasks_total{agent_version="mock-v1",environment="local"} 100.0
+# HELP agent_tasks_created Total Agent tasks completed by the API.
+# TYPE agent_tasks_created gauge
+agent_tasks_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_task_success_total Total Agent tasks that completed without handoff or hallucination.
+# TYPE agent_task_success_total counter
+agent_task_success_total{agent_version="mock-v1",environment="local"} 15.0
+# HELP agent_task_success_created Total Agent tasks that completed without handoff or hallucination.
+# TYPE agent_task_success_created gauge
+agent_task_success_created{agent_version="mock-v1",environment="local"} 1.7969945754853258e+09
+# HELP agent_handoff_total Total Agent tasks handed off to a human.
+# TYPE agent_handoff_total counter
+agent_handoff_total{agent_version="mock-v1",environment="local"} 71.0
+# HELP agent_handoff_created Total Agent tasks handed off to a human.
+# TYPE agent_handoff_created gauge
+agent_handoff_created{agent_version="mock-v1",environment="local"} 1.7969945754873805e+09
+# HELP agent_tool_calls_total Total external tool calls attempted by the Agent.
+# TYPE agent_tool_calls_total counter
+agent_tool_calls_total{agent_version="mock-v1",environment="local",tool_name="mock_tool"} 14.0
+# HELP agent_tool_calls_created Total external tool calls attempted by the Agent.
+# TYPE agent_tool_calls_created gauge
+agent_tool_calls_created{agent_version="mock-v1",environment="local",tool_name="mock_tool"} 1.7969945755457869e+09
+# HELP agent_tool_errors_total Total external tool calls that failed.
+# TYPE agent_tool_errors_total counter
+agent_tool_errors_total{agent_version="mock-v1",environment="local",tool_name="mock_tool"} 14.0
+# HELP agent_tool_errors_created Total external tool calls that failed.
+# TYPE agent_tool_errors_created gauge
+agent_tool_errors_created{agent_version="mock-v1",environment="local",tool_name="mock_tool"} 1.7969945755457869e+09
